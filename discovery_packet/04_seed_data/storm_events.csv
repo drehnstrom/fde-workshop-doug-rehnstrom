@@ -1,0 +1,27 @@
+storm_event_id,event_name,primary_office_id,severity_tier,start_ts,end_ts,status,peak_snowfall_rate_in_hr,peak_wind_gust_mph,min_temp_f,fema_cat_b_eligible,incident_commander,summary_notes
+STM-2026-001,Early November Brooks Range Squall,OFF-FAI,2,2025-11-04 04:00:00-09:00,2025-11-05 00:00:00-09:00,CLOSED,1.4,38,-22,FALSE,T. Ostergaard,Completed regional winter response across OFF-FAI corridors.
+STM-2026-002,Turnagain Arm Freezing Rain Event,OFF-ANC,3,2025-11-07 22:00:00-09:00,2025-11-09 02:00:00-09:00,CLOSED,1.8,52,24,FALSE,K. Halvorsen,Completed regional winter response across OFF-ANC corridors.
+STM-2026-003,Thompson Pass November Gale,OFF-VAL,4,2025-11-12 19:00:00-09:00,2025-11-14 07:00:00-09:00,CLOSED,2.7,68,12,TRUE,C. Bruckner,Completed regional winter response across OFF-VAL corridors.
+STM-2026-004,Juneau Thane Wet Slide Storm,OFF-JNU,3,2025-11-16 18:00:00-09:00,2025-11-17 18:00:00-09:00,CLOSED,2.1,49,29,FALSE,L. Chilkat,Completed regional winter response across OFF-JNU corridors.
+STM-2026-005,Kenai Sterling Ice Fog & Glaze,OFF-KEN,2,2025-11-20 23:00:00-09:00,2025-11-21 17:00:00-09:00,CLOSED,0.9,31,14,FALSE,G. Nikiski,Completed regional winter response across OFF-KEN corridors.
+STM-2026-006,Norton Sound Coastal Blowing Snow,OFF-NOM,3,2025-11-24 22:00:00-09:00,2025-11-26 04:00:00-09:00,CLOSED,1.6,58,-11,FALSE,G. Kakaruk,Completed regional winter response across OFF-NOM corridors.
+STM-2026-007,Thanksgiving Interior Cold Snap & Snow,OFF-FAI,3,2025-11-28 01:00:00-09:00,2025-11-29 19:00:00-09:00,CLOSED,1.9,35,-34,FALSE,T. Ostergaard,Completed regional winter response across OFF-FAI corridors.
+STM-2026-008,Sitka North Pacific Atmospheric River,OFF-SIT,2,2025-12-01 03:00:00-09:00,2025-12-02 01:00:00-09:00,CLOSED,1.2,54,31,FALSE,C. Solovyov,Completed regional winter response across OFF-SIT corridors.
+STM-2026-009,Early December Chugach Blizzard,OFF-ANC,4,2025-12-05 00:00:00-09:00,2025-12-07 00:00:00-09:00,CLOSED,3.1,74,8,TRUE,K. Halvorsen,Completed regional winter response across OFF-ANC corridors.
+STM-2026-010,Kuskokwim Freeze-Up Overflow Storm,OFF-BET,3,2025-12-08 01:00:00-09:00,2025-12-09 09:00:00-09:00,CLOSED,1.5,44,-8,FALSE,W. Ayakan,Completed regional winter response across OFF-BET corridors.
+STM-2026-011,Haines Chilkat Heavy Snowfall,OFF-JNU,4,2025-12-10 19:00:00-09:00,2025-12-12 11:00:00-09:00,CLOSED,2.8,55,19,TRUE,L. Chilkat,Completed regional winter response across OFF-JNU corridors.
+STM-2026-012,Broad Pass & Cantwell Drift Event,OFF-FAI,3,2025-12-13 18:00:00-09:00,2025-12-14 20:00:00-09:00,CLOSED,2.0,51,-16,FALSE,T. Ostergaard,Completed regional winter response across OFF-FAI corridors.
+STM-2026-013,Cooper Landing Snow Squall,OFF-KEN,2,2025-12-16 23:00:00-09:00,2025-12-17 15:00:00-09:00,CLOSED,1.3,36,18,FALSE,G. Nikiski,Completed regional winter response across OFF-KEN corridors.
+STM-2026-014,Mid-December Keystone Canyon Whiteout,OFF-VAL,5,2025-12-20 00:00:00-09:00,2025-12-22 06:00:00-09:00,CLOSED,3.8,82,4,TRUE,C. Bruckner,Completed regional winter response across OFF-VAL corridors.
+STM-2026-015,Nome-Teller Ground Blizzard,OFF-NOM,4,2025-12-22 17:00:00-09:00,2025-12-24 07:00:00-09:00,CLOSED,2.2,69,-19,TRUE,G. Kakaruk,Completed regional winter response across OFF-NOM corridors.
+STM-2026-016,Mat-Su Hatcher Pass Windstorm,OFF-ANC,3,2025-12-25 22:00:00-09:00,2025-12-26 22:00:00-09:00,CLOSED,1.7,64,11,FALSE,K. Halvorsen,Completed regional winter response across OFF-ANC corridors.
+STM-2026-017,Solstice Dalton Arctic Plume,OFF-FAI,4,2025-12-28 16:00:00-09:00,2025-12-30 14:00:00-09:00,RECOVERY,2.5,61,-41,TRUE,T. Ostergaard,Completed regional winter response across OFF-FAI corridors.
+STM-2026-018,Kodiak Anton Larsen Wet Blizzard,OFF-SIT,3,2026-01-01 03:00:00-09:00,2026-01-02 07:00:00-09:00,CLOSED,2.0,59,27,FALSE,C. Solovyov,Completed regional winter response across OFF-SIT corridors.
+STM-2026-019,New Year Southcentral Snowband,OFF-ANC,3,2026-01-03 20:00:00-09:00,2026-01-05 02:00:00-09:00,CLOSED,1.9,43,15,FALSE,K. Halvorsen,Completed regional winter response across OFF-ANC corridors.
+STM-2026-020,Isabel Pass & Paxson Drift Cycle,OFF-VAL,3,2026-01-07 04:00:00-09:00,2026-01-08 06:00:00-09:00,CLOSED,1.8,48,-9,FALSE,C. Bruckner,Completed regional winter response across OFF-VAL corridors.
+STM-2026-021,Early January Yukon Valley Ice Fog,OFF-BET,2,2026-01-08 17:00:00-09:00,2026-01-09 13:00:00-09:00,CLOSED,0.8,28,-24,FALSE,W. Ayakan,Completed regional winter response across OFF-BET corridors.
+STM-2026-022,Southeast Panhandle Freezing Spray,OFF-JNU,3,2026-01-10 21:00:00-09:00,2026-01-11 21:00:00-09:00,CLOSED,1.7,50,22,FALSE,L. Chilkat,Completed regional winter response across OFF-JNU corridors.
+STM-2026-023,Chugach & Turnagain Pass Severe Blizzard,OFF-ANC,4,2026-01-14 14:00:00-09:00,,ACTIVE,2.9,67,14,TRUE,H. Miller,Active whiteout and wind-loading on Seward Hwy MP 68-95; intermittent avalanche holds.
+STM-2026-024,Thompson Pass Extreme Coastal Whiteout,OFF-VAL,5,2026-01-14 10:00:00-09:00,,ACTIVE,3.6,79,9,TRUE,C. Bruckner,Heavy snowfall exceeding 3 in/hr on Richardson Hwy MP 18-40; continuous rotary blower & artillery operations.
+STM-2026-025,Dalton Highway & Atigun Arctic Gale,OFF-FAI,4,2026-01-14 16:00:00-09:00,,ACTIVE,2.4,63,-5,TRUE,T. Ostergaard,Severe blowing snow at Atigun Pass combined with unseasonable mid-corridor warming near Yukon Crossing.
+STM-2026-026,Juneau Thane & Chilkat Heavy Wet Snow,OFF-JNU,4,2026-01-14 19:00:00-09:00,,ACTIVE,2.3,52,28,TRUE,L. Chilkat,Rapid wet-slab loading along Thane Rd avalanche paths and Haines Hwy border corridor.

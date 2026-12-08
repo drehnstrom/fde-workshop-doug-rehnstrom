@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars (gitignored) and populate your Organization and Billing IDs.
+admin_project_id             = "admin-project-517012"
+org_id                       = "REPLACE_WITH_ORG_ID"
+billing_account_id           = "REPLACE_WITH_BILLING_ACCOUNT_ID"
+parent_folder_id             = "" # Optional: leave empty to create directly under the Organization
+region                       = "us-central1"
+assured_workload_folder_name = "fedramp-high-folder-dar"
+kms_project_id               = "fde-kms-project-dar"
+solution_project_id          = "fde-solution-project-dar"

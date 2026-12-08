@@ -1,0 +1,9 @@
+office_id,region_code,region_name,office_name,street_address,city,state,zip_code,latitude,longitude,timezone,regional_director,dispatch_phone,cost_center_code,annual_winter_budget_usd
+OFF-ANC,ANC,Southcentral Region,Anchorage Central Region Headquarters,4111 Aviation Ave,Anchorage,AK,99502,61.1806,-149.9722,America/Anchorage,karen.halvorsen@alaska.gov,907-266-2400,ADS-CC-100,14850000
+OFF-FAI,FAI,Northern Interior Region,Fairbanks Northern Region Headquarters,2301 Peger Rd,Fairbanks,AK,99709,64.8197,-147.7767,America/Anchorage,thomas.ostergaard@alaska.gov,907-451-2200,ADS-CC-200,16200000
+OFF-JNU,JNU,Southeast Capital Region,Juneau Southcoast Region Headquarters,6860 Glacier Hwy,Juneau,AK,99801,58.3592,-134.5064,America/Juneau,leilani.chilkat@alaska.gov,907-465-1763,ADS-CC-300,7900000
+OFF-KEN,KEN,Kenai Peninsula District,Soldotna Peninsula Operations Office,46445 Sterling Hwy,Soldotna,AK,99669,60.4878,-151.0583,America/Anchorage,gregory.nikiski@alaska.gov,907-262-2181,ADS-CC-400,6400000
+OFF-VAL,VAL,Prince William Sound District,Valdez Richardson Corridor District Office,301 Egan Dr,Valdez,AK,99686,61.1292,-146.3483,America/Anchorage,caleb.bruckner@alaska.gov,907-834-1000,ADS-CC-500,8750000
+OFF-NOM,NOM,Northwest & Bering Strait District,Nome Western Ice Operations Office,Mile 4 Nome-Teller Hwy,Nome,AK,99762,64.5122,-165.4219,America/Nome,grace.kakaruk@alaska.gov,907-443-3444,ADS-CC-600,5100000
+OFF-BET,BET,Yukon-Kuskokwim Delta District,Bethel River Highway District Office,3600 Chief Eddie Hoffman Hwy,Bethel,AK,99559,60.785,-161.7922,America/Anchorage,walter.ayakan@alaska.gov,907-543-2495,ADS-CC-700,4950000
+OFF-SIT,SIT,Outer Coast Island District,Sitka Baranof Island Operations Office,605 Airport Rd,Sitka,AK,99835,57.0481,-135.3614,America/Sitka,claire.solovyov@alaska.gov,907-747-8345,ADS-CC-800,3850000
