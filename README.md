@@ -12,4 +12,6 @@ Google Public Sector FDE Academy: Skills Validation Workshop — **Alaska Depart
   * [Google Sheets Product Backlog](https://docs.google.com/spreadsheets/d/1HYISxwzZkK8YN9U33zLscfN_DM5PsGHVKW9v8pao7pg/edit?usp=sharing)
   * [Challenge-2-Backlog-Plan.md](./Challenge-2-Backlog-Plan.md)
 * **Challenge 3 — Creating a Compliant Landing Zone:**
-  * [challenge-3-landing-zone/](./challenge-3-landing-zone/) (Terraform FedRAMP High Assured Workloads folder `fedramp-high-folder-dar-0e76`, KMS project `fde-kms-project-dar-0e76`, Solution project `fde-solution-project-dar-0e76`)
+  * [challenge-3-landing-zone/](./challenge-3-landing-zone/) (Terraform FedRAMP High Assured Workloads folder `fedramp-high-folder-dar-5287`, KMS project `fde-kms-project-dar-5287`, Solution project `fde-solution-project-dar-5287`)
+* **Challenge 4 — Enterprise Data and Grounding:**
+  * [challenge-4-data-grounding/](./challenge-4-data-grounding/) (BigQuery `ads_operations` + 8 tables, CMEK GCS RAG bucket, Discovery Engine `us` data store with `BoostSpec`)

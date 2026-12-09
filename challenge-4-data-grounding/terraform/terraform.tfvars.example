@@ -1,0 +1,6 @@
+admin_project_id     = "admin-project-517012"
+solution_project_id  = "REPLACE_WITH_SOLUTION_PROJECT_ID"
+region               = "us-central1"
+discovery_location   = "us"
+storage_cmek_key_id  = "REPLACE_WITH_STORAGE_CMEK_KEY_ID"
+bigquery_cmek_key_id = "REPLACE_WITH_BIGQUERY_CMEK_KEY_ID"
