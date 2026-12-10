@@ -15,3 +15,5 @@ Google Public Sector FDE Academy: Skills Validation Workshop — **Alaska Depart
   * [challenge-3-landing-zone/](./challenge-3-landing-zone/) (Terraform FedRAMP High Assured Workloads folder `fedramp-high-folder-dar-5287`, KMS project `fde-kms-project-dar-5287`, Solution project `fde-solution-project-dar-5287`)
 * **Challenge 4 — Enterprise Data and Grounding:**
   * [challenge-4-data-grounding/](./challenge-4-data-grounding/) (BigQuery `ads_operations` + 8 tables, CMEK GCS RAG bucket, Discovery Engine `us` data store with `BoostSpec`)
+* **Challenge 5 — Programming a Custom MCP Server:**
+  * [challenge-5-mcp-server/](./challenge-5-mcp-server/) (2 FastMCP endpoints `/bq/mcp` & `/geo/mcp` on 1 authenticated, scale-to-zero Cloud Run service)

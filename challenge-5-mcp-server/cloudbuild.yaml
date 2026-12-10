@@ -1,0 +1,15 @@
+steps:
+  - name: "gcr.io/cloud-builders/docker"
+    args:
+      - "build"
+      - "-t"
+      - "us-central1-docker.pkg.dev/fde-solution-project-dar-5287/ads-containers/ads-mcp-server:v1"
+      - "."
+
+images:
+  - "us-central1-docker.pkg.dev/fde-solution-project-dar-5287/ads-containers/ads-mcp-server:v1"
+
+serviceAccount: "projects/fde-solution-project-dar-5287/serviceAccounts/ads-cloudbuild-sa@fde-solution-project-dar-5287.iam.gserviceaccount.com"
+
+options:
+  logging: CLOUD_LOGGING_ONLY
