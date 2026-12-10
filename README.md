@@ -17,3 +17,5 @@ Google Public Sector FDE Academy: Skills Validation Workshop — **Alaska Depart
   * [challenge-4-data-grounding/](./challenge-4-data-grounding/) (BigQuery `ads_operations` + 8 tables, CMEK GCS RAG bucket, Discovery Engine `us` data store with `BoostSpec`)
 * **Challenge 5 — Programming a Custom MCP Server:**
   * [challenge-5-mcp-server/](./challenge-5-mcp-server/) (2 FastMCP endpoints `/bq/mcp` & `/geo/mcp` on 1 authenticated, scale-to-zero Cloud Run service)
+* **Challenge 6 — Building an ADK Agent:**
+  * [challenge-6-dispatch-agent/](./challenge-6-dispatch-agent/) (Regional Crew Dispatch, Routing & Weather Coordinator deployed to Agent Runtime `3308053080611749888` with `ads-dispatch-agent-sa`)
