@@ -1,0 +1,11 @@
+metrics_to_run:
+  - final_response_quality_v2
+  - ads_policy_grounded_factuality
+
+custom_metrics:
+  - name: ads_policy_grounded_factuality
+    custom_function_file: ads_policy_judge.py
+
+thresholds:
+  final_response_quality_v2: 0.8
+  ads_policy_grounded_factuality: 4.5

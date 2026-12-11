@@ -19,3 +19,6 @@ Google Public Sector FDE Academy: Skills Validation Workshop — **Alaska Depart
   * [challenge-5-mcp-server/](./challenge-5-mcp-server/) (2 FastMCP endpoints `/bq/mcp` & `/geo/mcp` on 1 authenticated, scale-to-zero Cloud Run service)
 * **Challenge 6 — Building an ADK Agent:**
   * [challenge-6-dispatch-agent/](./challenge-6-dispatch-agent/) (Regional Crew Dispatch, Routing & Weather Coordinator deployed to Agent Runtime `3308053080611749888` with `ads-dispatch-agent-sa`)
+* **Challenge 7 — Security and Guardrails:**
+  * [challenge-7-security-guardrails/](./challenge-7-security-guardrails/) (Model Armor + SDP templates in `us`, ADK audit/guardrail callbacks, URI allowlist, and red-team verification)
+  * [challenge-8-evaluation/](./challenge-8-evaluation/) (50-case ADS evaluation dataset, `gemini-4-carbon` independent judge, and model comparison report across `gemini-3.8-flash`, `gemini-4-hydrogen`, and `gemini-4-neon`)
