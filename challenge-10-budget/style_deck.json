@@ -1,0 +1,5575 @@
+{
+  "requests": [
+    {
+      "updatePageProperties": {
+        "objectId": "p",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s1_accent",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "p",
+          "size": {
+            "width": {
+              "magnitude": 14,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 405,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s1_accent",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s1_pill1",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "p",
+          "size": {
+            "width": {
+              "magnitude": 195,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 36,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 4191000,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s1_pill1",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.11764705882352941,
+                  "green": 0.22745098039215686,
+                  "blue": 0.37254901960784315
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.00784313725490196,
+                    "green": 0.5176470588235295,
+                    "blue": 0.7803921568627451
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s1_pill1",
+        "text": "FedRAMP High Verified",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s1_pill1",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.8784313725490196,
+                "green": 0.9490196078431372,
+                "blue": 0.996078431372549
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s1_pill1",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s1_pill2",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "p",
+          "size": {
+            "width": {
+              "magnitude": 210,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 36,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 3149600,
+            "translateY": 4191000,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s1_pill2",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.11764705882352941,
+                  "green": 0.22745098039215686,
+                  "blue": 0.37254901960784315
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.00784313725490196,
+                    "green": 0.5176470588235295,
+                    "blue": 0.7803921568627451
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s1_pill2",
+        "text": "50-Case Model Benchmark",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s1_pill2",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.8784313725490196,
+                "green": 0.9490196078431372,
+                "blue": 0.996078431372549
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s1_pill2",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s1_pill3",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "p",
+          "size": {
+            "width": {
+              "magnitude": 205,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 36,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 6032500,
+            "translateY": 4191000,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s1_pill3",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.11764705882352941,
+                  "green": 0.22745098039215686,
+                  "blue": 0.37254901960784315
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.00784313725490196,
+                    "green": 0.5176470588235295,
+                    "blue": 0.7803921568627451
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s1_pill3",
+        "text": "<$28k/yr Projected Run-Rate",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s1_pill3",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.8784313725490196,
+                "green": 0.9490196078431372,
+                "blue": 0.996078431372549
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s1_pill3",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "i0",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 32,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "i1",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 15,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.7294117647058823,
+                "green": 0.9019607843137255,
+                "blue": 0.9921568627450981
+              }
+            }
+          },
+          "bold": false
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API1473259966_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9725490196078431,
+                  "green": 0.9803921568627451,
+                  "blue": 0.9882352941176471
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_hdr",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 62,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_hdr",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_bar",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 787400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_bar",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s2_hdr",
+          "s2_bar"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006171828814000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006171828814000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 177800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k1",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 54,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k1",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s2_k1",
+        "text": "9 / 10\nBacklog Approved",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s2_k1",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s2_k1",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k1_top",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k1_top",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k2",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 54,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 2590800,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k2",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s2_k2",
+        "text": "2 ADK + 1 No-Code\nProduction Agents",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s2_k2",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s2_k2",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k2_top",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 2590800,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k2_top",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k3",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 54,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 4724400,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k3",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s2_k3",
+        "text": "4 Skills ($0)\nZero Hosting Cost",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s2_k3",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s2_k3",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k3_top",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 4724400,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k3_top",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k4",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 54,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 6858000,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k4",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "insertText": {
+        "objectId": "s2_k4",
+        "text": "50 Cases\nMulti-Model Eval",
+        "insertionIndex": 0
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "s2_k4",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "s2_k4",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "alignment": "CENTER"
+        },
+        "fields": "alignment"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_k4_top",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 156,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 6858000,
+            "translateY": 990600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_k4_top",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s2_card",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1473259966_0",
+          "size": {
+            "width": {
+              "magnitude": 660,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 240,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 1828800,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s2_card",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s2_card"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006172360288000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "textbox_1797006172360288000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "lineSpacing": 112
+        },
+        "fields": "lineSpacing"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006172360288000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 635000,
+          "translateY": 1955800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API714687979_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9725490196078431,
+                  "green": 0.9803921568627451,
+                  "blue": 0.9882352941176471
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s3_hdr",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API714687979_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 62,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s3_hdr",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s3_bar",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API714687979_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 787400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s3_bar",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s3_hdr",
+          "s3_bar"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006174731917000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006174731917000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 177800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s3_card",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API714687979_0",
+          "size": {
+            "width": {
+              "magnitude": 650,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 296,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 1041400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s3_card",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s3_stripe",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API714687979_0",
+          "size": {
+            "width": {
+              "magnitude": 6,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 296,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 1041400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s3_stripe",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s3_card",
+          "s3_stripe"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006175097326000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 13.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "textbox_1797006175097326000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "lineSpacing": 115
+        },
+        "fields": "lineSpacing"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006175097326000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 711200,
+          "translateY": 1193800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API1371641024_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9725490196078431,
+                  "green": 0.9803921568627451,
+                  "blue": 0.9882352941176471
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s4_hdr",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1371641024_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 62,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s4_hdr",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s4_bar",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1371641024_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 787400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s4_bar",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s4_hdr",
+          "s4_bar"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006176673785000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006176673785000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 177800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API249194447_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 0,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 6
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 4
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 5
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API249194447_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 1,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 6
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.8784313725490196,
+                  "green": 0.9490196078431372,
+                  "blue": 0.996078431372549
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 4
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 5
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API249194447_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 2,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 6
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9450980392156862,
+                  "green": 0.9607843137254902,
+                  "blue": 0.9764705882352941
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 4
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 5
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API249194447_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 3,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 6
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 4
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 5
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API249194447_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 4,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 6
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.996078431372549,
+                  "green": 0.9490196078431372,
+                  "blue": 0.9490196078431372
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.6,
+                "green": 0.10588235294117647,
+                "blue": 0.10588235294117647
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.6,
+                "green": 0.10588235294117647,
+                "blue": 0.10588235294117647
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.6,
+                "green": 0.10588235294117647,
+                "blue": 0.10588235294117647
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.6,
+                "green": 0.10588235294117647,
+                "blue": 0.10588235294117647
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 4
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.6,
+                "green": 0.10588235294117647,
+                "blue": 0.10588235294117647
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API249194447_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 5
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.6,
+                "green": 0.10588235294117647,
+                "blue": 0.10588235294117647
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableBorderProperties": {
+        "objectId": "SLIDES_API249194447_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 0,
+            "columnIndex": 0
+          },
+          "rowSpan": 5,
+          "columnSpan": 6
+        },
+        "borderPosition": "ALL",
+        "tableBorderProperties": {
+          "tableBorderFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.796078431372549,
+                  "green": 0.8352941176470589,
+                  "blue": 0.8823529411764706
+                }
+              }
+            }
+          },
+          "weight": {
+            "magnitude": 0.75,
+            "unit": "PT"
+          }
+        },
+        "fields": "tableBorderFill.solidFill.color,weight"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "SLIDES_API249194447_0",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 1066800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s4_banner",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1371641024_0",
+          "size": {
+            "width": {
+              "magnitude": 648,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 52,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 4064000,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s4_banner",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.8784313725490196,
+                  "green": 0.9490196078431372,
+                  "blue": 0.996078431372549
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.00784313725490196,
+                    "green": 0.5176470588235295,
+                    "blue": 0.7803921568627451
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s4_banner"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006193087631000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 13.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006193087631000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 635000,
+          "translateY": 4191000,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API1516794185_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9725490196078431,
+                  "green": 0.9803921568627451,
+                  "blue": 0.9882352941176471
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s5_hdr",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1516794185_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 62,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s5_hdr",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s5_bar",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1516794185_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 787400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s5_bar",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s5_hdr",
+          "s5_bar"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006194611865000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006194611865000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 177800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s5_card",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1516794185_0",
+          "size": {
+            "width": {
+              "magnitude": 340,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 296,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 406400,
+            "translateY": 1041400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s5_card",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s5_stripe",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1516794185_0",
+          "size": {
+            "width": {
+              "magnitude": 6,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 296,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 406400,
+            "translateY": 1041400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s5_stripe",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s5_card",
+          "s5_stripe"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006194948746000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "textbox_1797006194948746000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "lineSpacing": 112
+        },
+        "fields": "lineSpacing"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006194948746000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 0.5,
+          "scaleY": 1.0,
+          "translateX": 584200,
+          "translateY": 1168400,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API257402273_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9725490196078431,
+                  "green": 0.9803921568627451,
+                  "blue": 0.9882352941176471
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s6_hdr",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API257402273_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 62,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s6_hdr",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s6_bar",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API257402273_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 787400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s6_bar",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s6_hdr",
+          "s6_bar"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006196451852000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006196451852000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 177800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 0,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 0,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 1,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 1,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 2,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9450980392156862,
+                  "green": 0.9607843137254902,
+                  "blue": 0.9764705882352941
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 2,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 3,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 3,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 4,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9450980392156862,
+                  "green": 0.9607843137254902,
+                  "blue": 0.9764705882352941
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 4,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 5,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 5,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 5,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 5,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 5,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 6,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9450980392156862,
+                  "green": 0.9607843137254902,
+                  "blue": 0.9764705882352941
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 6,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 6,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 6,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 6,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 7,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 7,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 7,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 7,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 7,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableCellProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 8,
+            "columnIndex": 0
+          },
+          "rowSpan": 1,
+          "columnSpan": 4
+        },
+        "tableCellProperties": {
+          "tableCellBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.8784313725490196,
+                  "green": 0.9490196078431372,
+                  "blue": 0.996078431372549
+                }
+              }
+            }
+          },
+          "contentAlignment": "MIDDLE"
+        },
+        "fields": "tableCellBackgroundFill.solidFill.color,contentAlignment"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 8,
+          "columnIndex": 0
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 8,
+          "columnIndex": 1
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 8,
+          "columnIndex": 2
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "SLIDES_API508368389_0",
+        "cellLocation": {
+          "rowIndex": 8,
+          "columnIndex": 3
+        },
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.058823529411764705,
+                "green": 0.1607843137254902,
+                "blue": 0.25882352941176473
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,bold,foregroundColor"
+      }
+    },
+    {
+      "updateTableBorderProperties": {
+        "objectId": "SLIDES_API508368389_0",
+        "tableRange": {
+          "location": {
+            "rowIndex": 0,
+            "columnIndex": 0
+          },
+          "rowSpan": 9,
+          "columnSpan": 4
+        },
+        "borderPosition": "ALL",
+        "tableBorderProperties": {
+          "tableBorderFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.796078431372549,
+                  "green": 0.8352941176470589,
+                  "blue": 0.8823529411764706
+                }
+              }
+            }
+          },
+          "weight": {
+            "magnitude": 0.75,
+            "unit": "PT"
+          }
+        },
+        "fields": "tableBorderFill.solidFill.color,weight"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "SLIDES_API508368389_0",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 939800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s6_banner",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API257402273_0",
+          "size": {
+            "width": {
+              "magnitude": 648,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 46,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 4216400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s6_banner",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.8627450980392157,
+                  "green": 0.9882352941176471,
+                  "blue": 0.9058823529411765
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.08627450980392157,
+                    "green": 0.6392156862745098,
+                    "blue": 0.2901960784313726
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s6_banner"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006285165547000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.0784313725490196,
+                "green": 0.3254901960784314,
+                "blue": 0.17647058823529413
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006285165547000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 609600,
+          "translateY": 4343400,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API575875691_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.9725490196078431,
+                  "green": 0.9803921568627451,
+                  "blue": 0.9882352941176471
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s7_hdr",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API575875691_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 62,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s7_hdr",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s7_bar",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API575875691_0",
+          "size": {
+            "width": {
+              "magnitude": 720,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 4,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 787400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s7_bar",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s7_hdr",
+          "s7_bar"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006291263262000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006291263262000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 457200,
+          "translateY": 177800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s7_card",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API575875691_0",
+          "size": {
+            "width": {
+              "magnitude": 650,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 296,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 1041400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s7_card",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 1.0,
+                  "green": 1.0,
+                  "blue": 1.0
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.796078431372549,
+                    "green": 0.8352941176470589,
+                    "blue": 0.8823529411764706
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s7_stripe",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API575875691_0",
+          "size": {
+            "width": {
+              "magnitude": 6,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 296,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 457200,
+            "translateY": 1041400,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s7_stripe",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s7_card",
+          "s7_stripe"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006293350935000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 13.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.11764705882352941,
+                "green": 0.1607843137254902,
+                "blue": 0.23137254901960785
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "textbox_1797006293350935000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "lineSpacing": 115
+        },
+        "fields": "lineSpacing"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006293350935000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 711200,
+          "translateY": 1193800,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updatePageProperties": {
+        "objectId": "SLIDES_API1385021474_0",
+        "pageProperties": {
+          "pageBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.058823529411764705,
+                  "green": 0.1607843137254902,
+                  "blue": 0.25882352941176473
+                }
+              }
+            }
+          }
+        },
+        "fields": "pageBackgroundFill.solidFill.color"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s8_accent",
+        "shapeType": "RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1385021474_0",
+          "size": {
+            "width": {
+              "magnitude": 14,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 405,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 0,
+            "translateY": 0,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s8_accent",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.00784313725490196,
+                  "green": 0.5176470588235295,
+                  "blue": 0.7803921568627451
+                }
+              }
+            }
+          },
+          "outline": {
+            "propertyState": "NOT_RENDERED"
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "createShape": {
+        "objectId": "s8_card",
+        "shapeType": "ROUND_RECTANGLE",
+        "elementProperties": {
+          "pageObjectId": "SLIDES_API1385021474_0",
+          "size": {
+            "width": {
+              "magnitude": 632,
+              "unit": "PT"
+            },
+            "height": {
+              "magnitude": 220,
+              "unit": "PT"
+            }
+          },
+          "transform": {
+            "scaleX": 1,
+            "scaleY": 1,
+            "translateX": 558800,
+            "translateY": 1371600,
+            "unit": "EMU"
+          }
+        }
+      }
+    },
+    {
+      "updateShapeProperties": {
+        "objectId": "s8_card",
+        "shapeProperties": {
+          "shapeBackgroundFill": {
+            "solidFill": {
+              "color": {
+                "rgbColor": {
+                  "red": 0.11764705882352941,
+                  "green": 0.22745098039215686,
+                  "blue": 0.37254901960784315
+                }
+              }
+            }
+          },
+          "outline": {
+            "outlineFill": {
+              "solidFill": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.00784313725490196,
+                    "green": 0.5176470588235295,
+                    "blue": 0.7803921568627451
+                  }
+                }
+              }
+            },
+            "weight": {
+              "magnitude": 1,
+              "unit": "PT"
+            }
+          }
+        },
+        "fields": "shapeBackgroundFill.solidFill.color,outline"
+      }
+    },
+    {
+      "updatePageElementsZOrder": {
+        "pageElementObjectIds": [
+          "s8_card"
+        ],
+        "operation": "SEND_TO_BACK"
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006299689269000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 30,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 1.0,
+                "green": 1.0,
+                "blue": 1.0
+              }
+            }
+          },
+          "bold": true
+        },
+        "fields": "fontFamily,fontSize,foregroundColor,bold"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006299689269000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 558800,
+          "translateY": 482600,
+          "unit": "EMU"
+        }
+      }
+    },
+    {
+      "updateTextStyle": {
+        "objectId": "textbox_1797006301217665000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "fontFamily": "Roboto",
+          "fontSize": {
+            "magnitude": 15,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "opaqueColor": {
+              "rgbColor": {
+                "red": 0.8784313725490196,
+                "green": 0.9490196078431372,
+                "blue": 0.996078431372549
+              }
+            }
+          }
+        },
+        "fields": "fontFamily,fontSize,foregroundColor"
+      }
+    },
+    {
+      "updateParagraphStyle": {
+        "objectId": "textbox_1797006301217665000",
+        "textRange": {
+          "type": "ALL"
+        },
+        "style": {
+          "lineSpacing": 125
+        },
+        "fields": "lineSpacing"
+      }
+    },
+    {
+      "updatePageElementTransform": {
+        "objectId": "textbox_1797006301217665000",
+        "applyMode": "ABSOLUTE",
+        "transform": {
+          "scaleX": 1,
+          "scaleY": 1,
+          "translateX": 838200,
+          "translateY": 1651000,
+          "unit": "EMU"
+        }
+      }
+    }
+  ]
+}

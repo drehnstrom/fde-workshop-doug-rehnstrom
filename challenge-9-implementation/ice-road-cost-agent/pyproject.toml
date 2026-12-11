@@ -1,0 +1,20 @@
+[project]
+name = "ads-ice-road-cost-agent"
+version = "0.1.0"
+description = "ADS Ice-Road Bearing Capacity & Storm Cost Calculator (Backlog #5)"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "google-adk[gcp,otel-gcp]>=2.9.2,<3.0.0",
+    "google-cloud-modelarmor>=0.7.1,<1.0.0",
+    "google-cloud-dlp>=3.0.0",
+    "opentelemetry-resourcedetector-gcp<=1.12.0a0",
+    "a2a-sdk[http-server]>=1.0,<2",
+    "google-cloud-logging>=3.12.0,<4.0.0",
+    "google-cloud-aiplatform[agent-engines]>=1.156.0,<2.0.0",
+    "protobuf>=6.31.1,<7.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]

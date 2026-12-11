@@ -1,0 +1,16 @@
+name: 'ads-ice-road-cost-agent'
+acli_version: '1.8.0'
+agent_directory: 'app'
+region: 'us-central1'
+base_template: 'adk'
+generated_at: '2026-12-11T10:45:00+00:00'
+language: 'python'
+framework: 'google-adk'
+create_params:
+  root_agent_name: 'ads_ice_road_cost_calculator'
+  deployment_target: 'agent_runtime'
+  session_type: 'in_memory'
+  cicd_runner: 'skip'
+  is_a2a: true
+  agent_gateway: False
+  agent_guidance_filename: 'GEMINI.md'
